@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1e1e28">
+<title>Марков JS 1.1</title>
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%20JS%22%2C%22short_name%22%3A%22%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%231e1e28%22%2C%22theme_color%22%3A%22%231e1e28%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAFmUlEQVR4nO3d3VEUQRiF4dYyCIzCKwMwD8lAosEMIA8C4IooJAu9sKZq2ZqZnZ%2F%2B%2Bb5z3ucSdWm6z%2BmeGVkoBQAAAAAAAAAAAAAAAAAAAAAAAAAAILxPowdQ06%2Bff%2F6OHoOL389fJbKT%2Bosg8HFkLUS6QRP6%2BDKVIc1ACX4%2BGYoQfoCKwX98upv9%2BMP9e%2BeR9BG5CGEHphj8UpbDP1EtQSkxixBuQK7Bv0YR%2Bvg8egCXVMOPjyKtc5gCRJqU2vbu%2Fkf%2FTSZR1nv4URRlIlo5G2TlS6HJyEuioSeAevixzcgcDCsA4celUXkYUgDCjzkjctG9AIQfa3rnI8xTIGCErgVw3P3PPMVxeAI0p2dOuhXAMfyTI0F2Df%2BkV166FMA5%2FDiuR26%2BtP4E%2BG%2Fa0Z2%2FGS6i5icAu%2F9HBHyf1vnhKRCsNS0Auz9qaJkjTgBYa1YAdn%2FU1CpPnACw1qQA7P5ooUWuOAFgjQLAWvUCcPmDlmrnixMA1igArFEAWKtaAK7%2F0UPNnHECwBoFgDXeEFNi%2FRjC3mNxf3%2BCZQEiBX60y7lwLINVAQj%2BOscyWNwDPD7dEf6dXOZLvgAuC9mCw8YhXQD1xetFeR4lC%2BCwc%2FWmOp9yBVBdqAgU51auAGhLrQRSBVBbnKiU5lmmAEqLkoHKfEsUQGUxslGYd4kCAEelL4DCLpRZ9vlPXwDgjNQFyL77qMi8DqkLAJxFAWCNAsBa2gJkvu5UlHU90hYAqIECwBoFgDUKAGsUANYoAKxZ%2FVygGr59%2FzH78bfXF8txZMcJsMNS6G79meo4FFCAjbYEq0f4ooxDBQXYYE%2BgWoYvyjiUUIAbjgSpRfiijEMNBVhxJkA1wxdlHIooAKxRgAU1dk6l11BFAWCNAsAaBZiheAPLZdA8CgBrFADWKACsUQBYowCwRgFgjQLAGgWYUfNdVWdeK8o4lFEAWKMAsEYBFtS4ZFB6DVUUANYowAqFG1h2%2F3UU4IYjAWoRuijjUEMBNtgTpJahizIOJRRgoy2B6hG6KONQQQF2WAtWz9BFGYcCfjboTlECFmUc2XECwBoFgDUKAGsUANYoAKxRAFijALBGAWCNAsAaBYA1CgBrFADWKACsUQBYowCwRgFgjTfErLj%2BtUJZ3oRyOe4sYx6FE2DB3O%2FUyvB7tq7H%2BO37jxTjHoUCLFDaOZW%2BltoowE6Rd9PIY4uKAqxY2jmjXVasjYfdfx0FuGEtQBFKsDYGwn8bT4E2eHt9WQzaiCcuW4pH%2BLdJewI83L93%2FXxbAtX60mjr648If%2B%2F1qIUTYIe1k%2BDS3N%2FZG8qjRWLn34cC7DQFbG9AW98vEPxj0l4ClTL22H17fQkRugjjyHr5UwonwGlHT4RanxfnUIBKLgPZqgyEvr70BXi4fy%2BPT3ejh%2FHBXFD3liJL2DNf%2FpQiUIBSYpbgWpZA75E9%2FKUkvwkGzpIpgMJulInKfFctwO%2Fnr59qvt5eKosS3eh5rpkzmRNgMnpx1KnNr1wBStFbpCgU51WyAKVoLtZIqvNZvQCj7wMuqS5ab5HmsXa%2BZE%2BASaTFy%2Bbh%2Fl1%2B%2FuQLUIrHQtbmMl%2FNLld%2B%2Ffzzt9VrnxX9f41HiR76FpfXEt8Ksdf1QjsXInroW2t6wxr5FEAurR6uWNwDAEuaFiDSI1Hk1TJHnACw1rwAnAI4o3V%2BOAFgrUsBOAVwRI%2FcdDsBKAH26JWXrpdAlABb9MwJ9wCw1r0AnAJY0zsfQ04ASoA5I3Ix7BKIEuDSqDwMvQegBChlbA7CBJDvHPUTYQMM8xQowmSgnyjrHaYApcSZFLQVaZ3DDOQal0R6IgV%2FEm5A1yhCfhGDPwk7sGsUIZ%2FIwZ%2BEH%2BA1ihBfhuBP0gx0DmWII1PoL6Uc9BIK0U%2FWwAMAAAAAAAAAAAAAAAAAAAAAAAAAsvoHbNjvZr1KMVgAAAAASUVORK5CYII%3D%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image%2Fpng%22%7D%2C%7B%22src%22%3A%22data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAQwklEQVR4nO3dy5kURxqG0WQejAArWGEAfggPhDXIA%2FADA1hhhfBCs2iaLrrrkpUZGbfvnNU8oxkpKi%2Fxv5nVtJYFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIBfXrVeAOP6%2B69%2F%2F2u9BmBZ%2Fvn61l7O3Vw0XGXIw9jEAZe4MPjNsIcMooBlEQDRDHxgWQRBKic9jKEPXCMGcjjRkzPwgT0Ewbyc2EkZ%2FEBJQmA%2BTuhEDH2gBjEwBydxAgY%2F0IIQGJuTNzCDH%2BiBEBiTkzYYQ589Pn95c%2FWvf%2Fr4s9JKmJUYGIcTNQiDny1uDfxbBAFbCYH%2BOUEDMPy5197B%2F5wQYAsR0Dcnp2MGP1uUHv6PRABbCYE%2BOSkdMvjZ4qjB%2F5wQYCsh0BcnoyMGP1vVGv6PRAB7CIE%2B%2FK%2F1Anhg%2BLNV7eHf6p%2FJPOx3fVBhjbkR2KP1IPYmgL28DWjHG4CGDH%2F2aD38e1kDY7MPtiMAGnHRAzywH7bh1UtlLnRK6O3J21cBlOIrgXq8AajI8KeE3ob%2FsvS5JsZkn6xHAFTiogZYx35Zh1ctB3MhU1LvT9q%2BCqA0XwkcxxuAAxn%2BAPvYR48jAA7iogUow356DAFwABcrQFn21fIEQGEuUo7S%2B%2Ff%2FyzLGGhmX%2FbUsAVCQixPgWPbZcgRAIS5KgDrst2UIgAJcjAB12Xf3EwA7uQgB2rD%2F7iMAdnDxAbRlH95OAGzkogPog%2F14GwGwgYsNoC%2F25fsJgDu5yGhlhN%2BzP8IamZf9%2BT4C4A4uLoC%2B2afXEwAruagAxmC%2FXkcAAEAgAbCCmqQXPX%2FH3vPayGPfvk0A3OAiAhiT%2Ffs6AXCFi4ce9fik3eOaYFns49cIABhQTwO3p7UA6wmAC1QjwBzs5%2BcJgDNcLIyghyfvHtYAa9jXXxIAz7hIGEnLAWz4Mxr7%2B58EAAyuxSA2%2FGF8AuCEOmRUNQey4c%2FI7PNPXrVeQC9cFMzi85c3h%2Fx9DX5m8s%2FXt%2FHzzxsAmIxBDawhABZP%2F8xHBMB19n0BAACR4gNABQJkSt%2F%2F4wMAABJFB0B6%2FQGkS54DsQGQfNIBeJI6D2IDAACSRQZAau0BcF7iXIgMAABIJwAAIFBcACS%2B5gHgtrT5EBcAAEBYAKTVHQD3SZoTUQEAADyICYCkqgNgu5R5ERMAAMATAQAAgSICIOV1DgBlJMyNiAAAAP40fQAkVBwA5c0%2BP6YPAADgJQEAAIEEAAAEmjoAZv%2F%2BBoBjzTxHpg4AAOA8AQAAgaYNgJlf2wBQz6zzZNoAAAAuEwAAEEgAAECgKQNg1u9rAGhjxrkyZQAAANcJAAAIJAAAIJAAAIBA0wXAjD%2BoAUB7s82X6QIAALhNAABAIAEAAIEEAAAEEgAAEEgAAECgV60XUNJsf0SDdT5%2FedN6CYT69PFn6yXQwD9f304xO1%2B3XgCsZdDTm0vXpDBgBAKAbhn4jOr02hUD9EoA0BVDn9k8v6YFAb0QAHTB4CfF47UuBGhNANCMoU8yXxPQmgCgOoMf%2FuStAC0IAKox%2BOE6IUBNfhEQh%2Fv85Y3hD3dwv1CDAOBQNjLYRjhzNAHAIWxeUIb7iKMIAIqzYUFZgpojCACKsknBcdxflORPAVCEjQnq8CcFKMUbAHYz%2FKE%2B9x17CQB2sQlBO%2B4%2F9hAAbGbzgfbch2wlANjEpgP9cD%2ByhQDgbjYb6I%2F7knsJAO5ik4F%2BuT%2B5hwBgNZsL9M99yloCgFVsKjAO9ytrCABuspnAeNy33CIAuMomAuNy%2F3KNAACAQAKAizw9wPjcx1wiADjLpgHzcD9zjgDgBZsFzMd9zXMCAAACCQD%2B4CkB5uX%2B5pQA4DebA0AOAQAQROjzSACwLItNAZK431kWAQAAkQQAngYgkPseAQAAgQRAOE8BkMv9n00AAEAgAQAAgQRAMK%2F%2FAPtALgEAAIEEQCjVDzyyH2QSAAAQSAAAQCABEMjrPuA5%2B0IeAQAAgQQAAAQSAAAQSACE8T0fcIn9IYsAAIBAAgAAAgkAAAgkAAAgkAAAgEACIIif8AVusU%2FkEAAAEEgAAEAgAQAAgQQAAAQSAAAQSAAAQCABAACBBAAABBIAABBIAABAIAEAAIEEAAAEEgAAEEgAAEAgAQAAgQQAAAQSAAAQ6HXrBcCI3r3%2FcPWv%2F%2Fj%2BrdJKMjjeUJ4AgJVuDaFL%2F1vDaRvHG44lAOCGewbRtf%2B%2FwbSO4w11CAC4YO8guvT3M5jOc7yhLj8ECGeUHka1%2Ft6jcryhPm8A4EStYeHp9IHjDe14AwC%2FtHhSTH46dbyhLQEAS9vBkDiUHG9oTwAQr4eB0MMaaunhs%2FawBmhNAABAIAFAtJ6eBHtay1F6%2Bow9rQVaEADE6nEA9LimUnr8bD2uCWoRAETqeePveW1b9fyZel4bHEkAAEAgAUCcEZ74RljjWiN8lhHWCKUJAAAIJACIMtKT3khrvWSkzzDSWqEEAQAAgQQAMUZ8whtxzY9GXPuIa4atBAAABBIAABBIABBh5Fe7I659xDU%2FGnntcA8BAACBBAAABBIATG%2BGV7ojfYaR1nrJDJ8BbhEAABBIAABAIAEAAIEEAAAEEgBMbaYf5hrhs4ywxrVm%2BixwjgAAgEACAAACCQAACCQAACCQAACAQAIAAAIJAAAIJAAAIJAAAIBAAgAAAgkAAAgkAAAgkAAAgEACgKn9%2BP6t9RKKGeGzjLDGtWb6LHCOAACAQAIAAAIJAAAIJAAAIJAAYHoz%2FDDXSJ9hpLVeMsNngFsEAAAEEgAAEEgAEGHkV7ojrn3ENT8aee1wDwEAAIEEAAAEEgDEGPHV7ohrfjTi2kdcM2wlAAAgkAAgykhPeCOt9ZKRPsNIa4USBAAABBIAxBnhSW%2BENa41wmcZYY1QmgAAgEACgEg9P%2FH1vLatev5MPa8NjiQAiNXjxt%2Fjmkrp8bP1uCaoRQAQracB0NNajtLTZ%2BxpLdCCAACAQAKAeD08Cfawhlp6%2BKw9rAFaEwCwtB0IicPI8Yb2BAD80mIwJA8jxxvaet16AdCTxwHx7v2HKv%2BcdI43tOMNAJxx5MAwjF5yvKE%2BbwDggtJPpwbRdY431CUA4Ia9g8kguo%2FjDXUIAFjpdLDcGk6G0H6ONxxLAMAGBk5djjeU54cAASCQAACAQAIAAAIJAAAIJAAAIJAAAIBAAgAAAgkAAAgkAAAgkAAAgEACAAACCQAACCQAACCQAACAQAIAAAIJAAAIJAAAIJAAAIBAAgAAAgkAAAgkAAAgkAAAgEACAAACCQAACCQAACCQAACAQAIAAAIJAAAIJAAAIJAAAIBAAgAAAgkAAAgkAAAgkAAAgEACAAACCQAACCQAACCQAACAQAIAAAIJAAAIJAAAIJAAAIBAAgAAAr1uvQDozbv3H37%2F5x%2FfvzVcCXs5l3CZNwDwy7v3H%2F4YGI%2F%2FHWM6dy6dT3jiDQDRDIQ8j%2BfcGwHSeQNApHueBkXCeNacM28ESOcNAFG2bvjv3n%2FwxDiIe8%2BxnxMglTcAxNj7tOdpsX%2FOMawnAAAgkAAgRonXu54Q%2B1Xi3PgKgCQCAO4kAvrjnMD9BABRSj3h%2BQnyPpQ8D57%2BSSMAYAcR0I5jD%2FsIAOKUftIziOorfcw9%2FZNIABDpiAgQAsc74jgb%2FqQSAMQ6YuMXAsc46rga%2FiTzmwDhAH7ffBliCo7jDUCQTx9%2Ftl5Cd44e0N4IbFPjuImz8%2BwTOQQA8WoMAiGwTq3jZPiDrwBgWZaHgVBj8PgXz7xUO4wcd3jgDQD8UnswpL8VaPH5DX944g0AnKj1JuDU83%2FerEOqdezMelxhKwEAzzwOilYDa5YgaD3wH416%2FFrwA4BZBECYTx9%2FLp%2B%2FvGm9jCG0eBtwzrk19DbUejhO5%2FR2nKAnAgCu6CUCnru1Jr%2Fu2PCHWwQA3ND6K4EtRlpraQY%2FrONPAQTyPd82Bkv%2FnKPt7At5vAGAO4z4NiCBwQ%2F3EwCwgRDog8EP2%2FkKAHYwgNpx7Mvx%2Bj%2BTAAjlhi%2Fnx%2FdvhlFFjjeU4SsAKOR0KPlqoCwDH8rzBiCYtwDH8ZRahuN4PPtALm8A4EB%2BWHAbQx%2BOJwCgAl8P3Gbo1%2BfpP5sACOffDVCfGHhi6EM7AgAaej4AZw8CAx%2F6IQDwFqAjswWBgd8vr%2F8RANCxcwO01ygw7Mdh%2BLMsAoBfvAUYx61Be1QgGPAwFwHAbyJgDgY113j659FUvwjon69vX7VeAwDzmmnOTBUA7OfpAObl%2FuaUAOAFmwTMx33NcwIAAAIJAM7ytADzcD9zjgDgIpsGjM99zCUCAGBShj%2FXTBcAM%2F0RjR7YQAAezDZfpgsAyhMBMB73LbcIAFaxmcA43K%2BsIQBYzaYC%2FXOfspYA4C42F%2BiX%2B5N7TBkAs%2F2gRm9sMtAf9%2BWxZpwrUwYAx7PZQD%2Fcj2whANjMpgPtuQ%2FZSgCwi80H2nH%2Fscd032mc%2Bvuvf%2F9rvYYUn7%2B8ab0EiGHw1zXj9%2F%2FL4g0AhXz6%2BNOmBBW4zyhFAFCUzQmO4%2F6ipClfa5zyNUAbvhKAcgz%2BdmZ9%2Fb8s3gBwEF8JQBnuI47yuvUCmNvj5uWNANzH4Odo3gBQhc0M1vH2jFqm%2FW7jlJ8D6Iu3AXCewd%2BXmb%2F%2FXxZfAdCArwXgiaFPK1PXzSlvAfomBkhj8Pdt9qf%2FZfEGgE54K0ACQ5%2BeCAC6crpBigFmYOjTq%2BlfcZzyNcDYBAEjMPDHl%2FD6f1m8AWAglzZWYUArhj0ji6icU94CAHBJytP%2FsvhFQAAQKS4AkuoOgPXS5kNcAAAAAgAAIkUGQNprHgCuS5wLkQEAAOliAyCx9gB4KXUexAbAsuSedAAeJM%2BB6AAAgFTxAZBcfwDJ0vf%2F%2BAAAgEQCYFGBAGns%2BwIAACIJgF%2FUIEAG%2B%2F0DAXDCRQEwN%2Fv8EwEAAIEEwDPqEGBO9vc%2FCYAzXCQAc7GvvyQALnCxAMzBfn6eAACAQALgCtUIMDb7%2BGUC4AYXD8CY7N%2FXCYAVXEQAY7Fv3yYAACCQAFhJTQKMwX69jgC4g4sKoG%2F26fUEwJ1cXAB9sj%2FfRwBs4CID6It9%2BX4CYCMXG0Af7MfbCIAdXHQAbdmHtxMAO7n4ANqw%2F%2B4jAApwEQLUZd%2FdTwAU4mIEqMN%2BW4YAKMhFCXAs%2B2w5AqAwFyfAMeyvZQmAA7hIAcqyr5YnAA7iYgUow356DAFwIBctwD720eM4sJX8%2Fde%2F%2F7VeA8AoDP7jeQNQiYsZYB37ZR0CoCIXNcB19sl6HOhGfCUA8MTgr88bgEZc7AAP7IdtCICGXPRAOvtgOw58J3wlACQx%2BNvzBqATbgYghf2uD05Ch7wNAGZk8PfFyeiYEABmYPD3yUkZgBAARmTw983PAAzATQSMxr7VPydoMN4GAD0z%2BMfhRA1MDAA9MPTH5KRNQAgALRj8Y3PyJiIEgBoM%2Fjk4iZMSA0BJhv58nNDJCQFgD4N%2FXk5sGEEAXGPg53Cig4kBYFkM%2FVROOr8JAshg4LMsAoAbRAGMzbDnEhcGm4kD6IMhDwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACX9Hz6n%2F7QPsXovAAAAAElFTkSuQmCC%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fpng%22%7D%5D%7D">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAFmUlEQVR4nO3d3VEUQRiF4dYyCIzCKwMwD8lAosEMIA8C4IooJAu9sKZq2ZqZnZ/++b5z3ucSdWm6z+meGVkoBQAAAAAAAAAAAAAAAAAAAAAAAAAAILxPowdQ06+ff/6OHoOL389fJbKT+osg8HFkLUS6QRP6+DKVIc1ACX4+GYoQfoCKwX98upv9+MP9e+eR9BG5CGEHphj8UpbDP1EtQSkxixBuQK7Bv0YR+vg8egCXVMOPjyKtc5gCRJqU2vbu/kf/TSZR1nv4URRlIlo5G2TlS6HJyEuioSeAevixzcgcDCsA4celUXkYUgDCjzkjctG9AIQfa3rnI8xTIGCErgVw3P3PPMVxeAI0p2dOuhXAMfyTI0F2Df+kV166FMA5/DiuR26+tP4E+G/a0Z2/GS6i5icAu/9HBHyf1vnhKRCsNS0Auz9qaJkjTgBYa1YAdn/U1CpPnACw1qQA7P5ooUWuOAFgjQLAWvUCcPmDlmrnixMA1igArFEAWKtaAK7/0UPNnHECwBoFgDXeEFNi/RjC3mNxf3+CZQEiBX60y7lwLINVAQj+OscyWNwDPD7dEf6dXOZLvgAuC9mCw8YhXQD1xetFeR4lC+Cwc/WmOp9yBVBdqAgU51auAGhLrQRSBVBbnKiU5lmmAEqLkoHKfEsUQGUxslGYd4kCAEelL4DCLpRZ9vlPXwDgjNQFyL77qMi8DqkLAJxFAWCNAsBa2gJkvu5UlHU90hYAqIECwBoFgDUKAGsUANYoAKxZ/VygGr59/zH78bfXF8txZMcJsMNS6G79meo4FFCAjbYEq0f4ooxDBQXYYE+gWoYvyjiUUIAbjgSpRfiijEMNBVhxJkA1wxdlHIooAKxRgAU1dk6l11BFAWCNAsAaBZiheAPLZdA8CgBrFADWKACsUQBYowCwRgFgjQLAGgWYUfNdVWdeK8o4lFEAWKMAsEYBFtS4ZFB6DVUUANYowAqFG1h2/3UU4IYjAWoRuijjUEMBNtgTpJahizIOJRRgoy2B6hG6KONQQQF2WAtWz9BFGYcCfjboTlECFmUc2XECwBoFgDUKAGsUANYoAKxRAFijALBGAWCNAsAaBYA1CgBrFADWKACsUQBYowCwRgFgjTfErLj+tUJZ3oRyOe4sYx6FE2DB3O/UyvB7tq7H+O37jxTjHoUCLFDaOZW+ltoowE6Rd9PIY4uKAqxY2jmjXVasjYfdfx0FuGEtQBFKsDYGwn8bT4E2eHt9WQzaiCcuW4pH+LdJewI83L93/XxbAtX60mjr648If+/1qIUTYIe1k+DS3N/ZG8qjRWLn34cC7DQFbG9AW98vEPxj0l4ClTL22H17fQkRugjjyHr5UwonwGlHT4RanxfnUIBKLgPZqgyEvr70BXi4fy+PT3ejh/HBXFD3liJL2DNf/pQiUIBSYpbgWpZA75E9/KUkvwkGzpIpgMJulInKfFctwO/nr59qvt5eKosS3eh5rpkzmRNgMnpx1KnNr1wBStFbpCgU51WyAKVoLtZIqvNZvQCj7wMuqS5ab5HmsXa+ZE+ASaTFy+bh/l1+/uQLUIrHQtbmMl/NLld+/fzzt9VrnxX9f41HiR76FpfXEt8Ksdf1QjsXInroW2t6wxr5FEAurR6uWNwDAEuaFiDSI1Hk1TJHnACw1rwAnAI4o3V+OAFgrUsBOAVwRI/cdDsBKAH26JWXrpdAlABb9MwJ9wCw1r0AnAJY0zsfQ04ASoA5I3Ix7BKIEuDSqDwMvQegBChlbA7CBJDvHPUTYQMM8xQowmSgnyjrHaYApcSZFLQVaZ3DDOQal0R6IgV/Em5A1yhCfhGDPwk7sGsUIZ/IwZ+EH+A1ihBfhuBP0gx0DmWII1PoL6Uc9BIK0U/WwAMAAAAAAAAAAAAAAAAAAAAAAAAAsvoHbNjvZr1KMVgAAAAASUVORK5CYII=">
+<style>
+  body { font-family: sans-serif; background:#1e1e28; color:#eee; margin:0;
+         display:flex; flex-direction:column; height:100vh; }
+  #chat { flex:1; overflow-y:auto; padding:12px; display:flex;
+          flex-direction:column; }
+  .msg { max-width:85%; margin:6px 0; padding:8px 12px; border-radius:12px;
+         white-space:pre-wrap; word-wrap:break-word; }
+  .bot  { background:#2d4a63; align-self:flex-start; }
+  .user { background:#3f5f3f; align-self:flex-end; margin-left:auto; }
+  .err  { background:#5c2323; align-self:center; color:#ffb0b0;
+          font-size:13px; }
+  #bar  { display:flex; gap:6px; padding:8px; background:#2a2a35; }
+  #inp  { flex:1; padding:10px; border-radius:8px; border:none; font-size:16px; }
+  button { padding:10px 12px; border:none; border-radius:8px;
+           background:#4a6fa5; color:#fff; cursor:pointer; }
+  .mini { font-size:12px; padding:6px 8px; background:#3a3a48; }
+</style>
+</head>
+<body>
+<div id="chat"></div>
+<div id="bar">
+  <input id="inp" placeholder="Напиши что-нибудь Маркову..." autocomplete="off">
+  <button id="send">➤</button>
+</div>
+<div id="bar" style="justify-content:center;">
+  <button class="mini" id="exportBtn">Экспорт памяти</button>
+  <button class="mini" id="importBtn">Импорт памяти</button>
+  <input type="file" id="fileInp" accept=".json" style="display:none">
+</div>
+
+<script>
+// предохранитель: любая ошибка JS печатается прямо в чат
+window.addEventListener('error', function(e){
+  try {
+    var d = document.createElement('div');
+    d.className = 'err';
+    d.textContent = 'Ошибка: ' + (e.message || 'неизвестно') +
+                    ' (строка ' + (e.lineno || '?') + ')';
+    document.getElementById('chat').appendChild(d);
+  } catch(_) {}
+});
+</script>
+
+<script>
+'use strict';
+// ============================================================
+// Марков JS 1.1 — порт бота 4.5.1 на чистый JavaScript.
+// Новое в 1.1: манифест PWA (можно «Добавить на главный экран»),
+// иконка, запасное хранилище, если браузер запретил память.
+// ============================================================
+
+const MEMORY_KEY = 'markov_memory';
+const BACKUP_KEY = 'markov_backup';
+
+// ---------- безопасное хранилище (1.0.1) ----------
+// content://-файлы в некоторых браузерах запрещают localStorage:
+// тогда бот живёт в оперативной памяти и честно предупреждает.
+const storage = (function(){
+  try {
+    const t = '__mk_test__';
+    localStorage.setItem(t, '1');
+    localStorage.removeItem(t);
+    return localStorage;
+  } catch (e) { return null; }
+})();
+function storeGet(k) { try { return storage ? storage.getItem(k) : null; }
+                       catch (e) { return null; } }
+function storeSet(k, v) { try { if (storage) storage.setItem(k, v); }
+                          catch (e) {} }
+
+// ---------- словари (как в 4.5.1) ----------
+const TRAIN = {
+  "привет": ["привет", "здравствуй", "хай", "приветик", "добрый день", "здорово",
+             "hello", "здравствуйте", "приветствую"],
+  "прощание": ["пока", "до свидания", "прощай", "увидимся", "спокойной ночи", "до встречи"],
+  "как дела": ["как дела", "как ты", "как жизнь", "как настроение", "что нового", "как поживаешь"],
+  "кто ты": ["кто ты", "что ты умеешь", "расскажи о себе", "ты бот", "ты кто такой"],
+  "спасибо": ["спасибо", "благодарю", "спс", "спасибки"],
+  "шутка": ["пошути", "расскажи шутку", "анекдот", "рассмеши меня",
+            "расскажи анекдот", "смешное расскажи"],
+  "настроение хорошее": ["хорошо", "отлично", "супер", "все хорошо", "все отлично",
+                         "прекрасно", "у меня все хорошо", "у меня все отлично",
+                         "я в порядке", "все супер", "моё настроение нормальное"],
+  "настроение плохое": ["плохо", "грустно", "устал", "тяжело", "все плохо",
+                        "плохое настроение", "я устал", "мне грустно", "мне плохо",
+                        "я расстроен", "все ужасно", "я очень устал", "я ужасно расстроен"],
+  "похвала": ["молодец", "умница", "ты молодец", "ты умница", "красавчик", "хорошая работа"],
+  "комплимент": ["ты умный", "ты классный", "ты крутой", "ты лучший", "ты хороший",
+                 "ты замечательный"],
+  "страх": ["мне страшно", "я боюсь", "мне тревожно", "страшно", "я напуган"],
+};
+
+const JOKES = [
+  "Почему программисты путают Хэллоуин и Рождество? Потому что OCT 31 = DEC 25!",
+  "Заходит бот в бар. Бармен спрашивает: что будете? Бот: 404 — напиток не найден.",
+  "— Сколько программистов нужно, чтобы вкрутить лампочку? — Ни одного, это проблема на стороне железа.",
+];
+
+const HELLO_REPLIES = ["Привет! Как твои дела?", "Приветствую! Чего хочешь?",
+  "Здравствуй! Рад тебя видеть!"];
+const HOW_ARE_YOU_REPLIES = [
+  "У меня всё отлично — учусь новым фразам. А у тебя как?",
+  "Работаю над собой, всё хорошо! А у тебя как?",
+  "Всё в порядке, болтаю с тобой. А у тебя как?"];
+const WHO_I_AM_REPLIES = [
+  "Я маленький бот. Помню факты, шутлю, фантазирую и даже веду дневник настроения!",
+  "Я болтливый бот: помню тебя, учусь фразам и иногда придумываю своё.",
+  "Я твой бот! Умею помнить, шутить, напоминать и сочувствовать."];
+const UNKNOWN_REPLIES = [
+  "Расскажи подробнее, я ещё учусь.",
+  "Хм, не понял. Научи меня? Напиши: когда я говорю ... отвечай ...",
+  "Это что-то новое для меня. Расскажи подробнее!"];
+const NAME_KNOWN_REPLIES = ["Тебя зовут {name}!", "Ты {name}, если я не путаюсь!",
+  "Я запомнил: тебя зовут {name}."];
+const NAME_UNKNOWN_REPLIES = [
+  "А как тебя зовут? Скажи: меня зовут ...",
+  "Пока не знаю! Представься: меня зовут ...",
+  "Хм, имени не припомню. Расскажи: меня зовут ..."];
+const GOOD_MOOD_REPLIES = ["Отлично! Рад за тебя!", "Здорово! Так держать!",
+  "Круто! Пусть так и будет!"];
+const BAD_MOOD_REPLIES = [
+  "Сочувствую... Всё наладится!", "Бывает. Держись!",
+  "Печально... Может, шутка поднимет настроение? Скажи 'пошути'"];
+const SOFT_BAD_REPLIES = [
+  "Сочувствую... Расскажешь, что случилось? Я рядом и слушаю.",
+  "Опять тяжело... Я тут. Могу пошутить или просто помолчать — как скажешь.",
+  "Держись. Хочешь рассказать, что происходит? Я запомню и никому не скажу."];
+const PRAISE_REPLIES = ["Спасибо! Приятно слышать!", "Спасибо, стараюсь!",
+  "Спасибо! И ты молодец!"];
+const COMPLIMENT_REPLIES = ["Спасибо! Ты тоже замечательный!",
+  "Ой, спасибо! Ты меня растопил.", "Спасибо! С тобой тоже приятно общаться!"];
+const FEAR_REPLIES = [
+  "Понимаю, бывает страшно. Хочешь рассказать, что случилось? Я слушаю и запомню, если захочешь.",
+  "Страх — это нормально. Расскажешь, что тебя пугает? Я сохраню это в памяти, если хочешь поделиться.",
+  "Держись! Если хочешь — расскажи, что случилось. Я запомню и никому не скажу."];
+const WORRY_SAVED_REPLIES = [
+  "Спасибо, что доверился. Я это запомнил. Всё наладится!",
+  "Запомнил. Спасибо, что поделился — так легче, правда?",
+  "Понял тебя и сохранил. Помни: всё наладится!"];
+const AUTO_FACT_REPLIES = ["Запомнил: {fact}.", "Понял! Записал себе: {fact}.",
+  "Интересно! Занёс в память: {fact}."];
+
+const STOP_WORDS = new Set(["а","и","но","ну","что","как","это","я","ты","он","она",
+  "оно","мы","вы","они","в","на","с","у","же","ли","бы","то","так","там","вот","по",
+  "за","из","до","об","не","ни","да","все","еще","уже","при","к","о"]);
+
+// Формат: [корень, искать_ли_внутри_слова]
+const STEMS = {
+  "привет": [["привет", true], ["здравств", true], ["хай", false]],
+  "прощание": [["до свидан", true], ["прощай", true], ["увидимс", true],
+               ["пока", false], ["бай", false]],
+  "спасибо": [["спасибо", true], ["благодар", true], ["спс", false]],
+  "шутка": [["анекдот", true], ["рассмеш", true], ["пошути", true]],
+  "настроение хорошее": [["отличн", true], ["супер", true], ["прекрасн", true],
+                         ["здорово", true], ["круто", false]],
+  "настроение плохое": [["устал", true], ["устаю", true], ["грустн", true],
+                        ["расстроен", true], ["печал", true], ["тоск", true],
+                        ["вымотал", true], ["выгорел", true], ["плох", true]],
+  "похвала": [["молодец", true], ["умниц", true], ["красавчик", true]],
+  "комплимент": [["классн", true], ["замечат", true]],
+  "страх": [["страшн", true], ["боюсь", true], ["боит", true],
+            ["тревожн", true], ["напуган", true]],
+};
+
+const THOUGHT_QUESTIONS = ["а что у тебя нового?", "расскажешь что-нибудь интересное?",
+  "что сегодня делал?"];
+
+// В JS \w не ловит кириллицу, поэтому классы выписаны явно
+const LIKE_FAVORITE_RE = /мо[йяеиё]\s+любим[а-яё]*\s+(.+)/i;
+const AGE_RE = /мне\s+(\d{1,4})(?!\d)\s*(?:год|года|лет)?/i;
+const FACT_PATTERNS = [
+  ["fact", /запомни[:,]?\s+(.+)/i],
+  ["name", /меня зовут\s+(\S.*)/i],
+  ["name", /мо[ёе] имя\s+(\S.*)/i],
+  ["age", AGE_RE],
+  ["like", /я (?:люблю|обожаю)\s+(.+)/i],
+  ["like", /мне нравится\s+(.+)/i],
+  ["like", LIKE_FAVORITE_RE],
+];
+
+const FACTOR_WORDS = new Set(["игра","игрушка","мультик","мультфильм","сериал","фильм",
+  "кино","жанр","песня","музыка","группа","исполнитель","певец","певица","блюдо","еда",
+  "напиток","фрукт","овощ","сладость","десерт","цвет","цвета","цветок","растение",
+  "книга","книги","автор","писатель","герой","персонаж","животное","порода","спорт",
+  "вид","сорт","марка","бренд","штука","вещь","предмет","тема","занятие","хобби",
+  "пример","это"]);
+
+const NAME_QUERY_RE = /как меня зовут|как мое имя|как моё имя|кто я/i;
+const BOT_NAME_QUERY_RE = /как тебя зовут|как твое имя|как твоё имя|как тебя имя/i;
+const BOT_NAME = "Марков";
+const BOT_NAME_REPLIES = [
+  "Меня зовут " + BOT_NAME + "! А тебя?",
+  "Я " + BOT_NAME + " — бот на цепи Маркова (JS-редакция).",
+  "Зовут меня " + BOT_NAME + ". Приятно познакомиться!"];
+
+const BIRTHDAY_SET_RE = /(?:родил[а-яё]*|день рождения)[^0-9а-яё]{0,6}(\d{1,2})\s+([а-яё]+)/i;
+const BIRTHDAY_QUERY_RE = /когда (?:мой|у меня)?\s*день рождения|когда я родил[а-яё]*/i;
+const MET_QUERY_RE = /сколько\s+(?:мы\s+)?(?:общаемся|знакомы)|как давно мы знакомы/i;
+const STAT_RE = /статистика настроения|настрой за неделю/i;
+const REMIND_RE = /напомни(?:\s+мне)?\s+через\s+(\d+)\s*(секунд[а-яё]*|минут[а-яё]*)\s*(.*)/i;
+const FEAR_RE = /мне страшно|страшно|я боюсь|боюсь|боит|тревожно|напуган/i;
+const TEACH_RE = /когда я говорю\s+(.+?)\s*(?:[—–\-:,])?\s*отвечай\s+(.+)/i;
+const COMMAND_RE = /когда я говорю|знаешь обо мне|забудь|запомни|как меня зовут|как тебя зовут|напомни|день рождения|родил|сколько мы|статистика|сохрани память|восстанови память|верни память|диагностика/i;
+const FOLLOWUP_SET = new Set(["почему","а почему","еще","а еще","а что дальше","а потом",
+  "продолжай","дальше","а что потом","и что потом"]);
+
+const MONTH_PREFIXES = [["январ",1],["феврал",2],["марта",3],["март",3],["апрел",4],
+  ["мая",5],["мае",5],["май",5],["июн",6],["июл",7],["август",8],["сентябр",9],
+  ["октябр",10],["ноябр",11],["декабр",12]];
+const MONTH_NAMES = {1:"января",2:"февраля",3:"марта",4:"апреля",5:"мая",6:"июня",
+  7:"июля",8:"августа",9:"сентября",10:"октября",11:"ноября",12:"декабря"};
+const DAYS_IN_MONTH = [31,29,31,30,31,30,31,31,30,31,30,31];
+
+const MOOD_ROOTS = ["устал","устаю","грустн","расстроен","страшн","боюс","тревожн",
+  "печал","тоск","вымотал","выгорел","плох"];
+
+// ---------- утилиты ----------
+function pluralRu(n, one, few, many) {
+  n = Math.abs(Math.floor(n)) % 100;
+  if (n >= 11 && n <= 14) return many;
+  const d = n % 10;
+  if (d === 1) return one;
+  if (d >= 2 && d <= 4) return few;
+  return many;
+}
+
+function cleanValue(v) {
+  return v.trim().replace(/^[ .!?,;:]+|[ .!?,;:]+$/g, "").trim();
+}
+
+function stripCategory(value) {
+  let words = value.split(/\s+/);
+  while (words.length && FACTOR_WORDS.has(words[0].toLowerCase())) words.shift();
+  return words.length ? words.join(" ") : value;
+}
+
+function normalize(text) {
+  const t = text.toLowerCase().replace(/ё/g, "е").replace(/[^а-яa-z0-9\s]/g, " ");
+  return t.split(/\s+/).filter(w => w);
+}
+
+function capitalizeName(value) {
+  return value ? value[0].toUpperCase() + value.slice(1) : value;
+}
+
+const DASH_SPLIT_RE = /\s+[—–-]\s+/;
+
+function cleanLikesList(likes) {
+  const cleaned = [];
+  for (const item of likes) {
+    if (typeof item !== "string") continue;
+    let it = cleanValue(item).replace(/^[—–-]+/, "").trim();
+    if (DASH_SPLIT_RE.test(it)) it = cleanValue(it.split(DASH_SPLIT_RE).pop());
+    it = stripCategory(it);
+    if (it && !cleaned.some(c => c.toLowerCase() === it.toLowerCase())) cleaned.push(it);
+  }
+  return cleaned;
+}
+
+function dayStr() {
+  const d = new Date();
+  return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" +
+         String(d.getDate()).padStart(2,"0");
+}
+
+function dayStrOf(d) {
+  return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" +
+         String(d.getDate()).padStart(2,"0");
+}
+
+function nowSec() { return Date.now() / 1000; }
+
+function defaultMemory() {
+  return {
+    name: null, age: null, likes: [], facts: [],
+    pairs: {}, chain: {}, starts: [], chain2: {}, starts2: [],
+    birthday: null, bday_greeted: null, met_at: null,
+    worries: [], reminders: [], recent: [], mood_log: [], bad_streak: 0,
+  };
+}
+
+const isNum = v => typeof v === "number" && isFinite(v);
+
+// ---------- валидация памяти ----------
+function validateKey(key, value) {
+  switch (key) {
+    case "name":
+      return (typeof value === "string" || value === null) ? value : null;
+    case "age":
+      return isNum(value) ? value : null;
+    case "likes": case "facts": case "starts": case "starts2": case "worries":
+      if (!Array.isArray(value)) return null;
+      return value.filter(v => typeof v === "string");
+    case "pairs":
+      if (typeof value !== "object" || value === null || Array.isArray(value)) return null;
+      { const clean = {};
+        for (const k in value) if (typeof value[k] === "string") clean[k] = value[k];
+        return clean; }
+    case "chain": case "chain2":
+      if (typeof value !== "object" || value === null || Array.isArray(value)) return null;
+      { const clean = {};
+        for (const k in value) {
+          const v = value[k];
+          if (Array.isArray(v) && v.every(x => typeof x === "string")) clean[k] = v;
+        }
+        return clean; }
+    case "birthday":
+      if (typeof value === "object" && value !== null) {
+        const d = value.day, m = value.month;
+        if (isNum(d) && isNum(m) && d >= 1 && d <= 31 && m >= 1 && m <= 12)
+          return { day: d, month: m };
+      }
+      return null;
+    case "bday_greeted":
+      return isNum(value) ? value : null;
+    case "met_at":
+      return isNum(value) ? value : null;
+    case "bad_streak":
+      return isNum(value) ? value : 0;
+    case "reminders":
+      if (!Array.isArray(value)) return null;
+      return value.filter(r => r && typeof r === "object" && typeof r.text === "string")
+        .map(r => ({ due: isNum(r.due) ? r.due : 0, text: r.text }));
+    case "recent":
+      if (!Array.isArray(value)) return null;
+      return value.filter(r => r && typeof r === "object" &&
+          typeof r.user === "string" && typeof r.bot === "string")
+        .map(r => ({ user: r.user, bot: r.bot }));
+    case "mood_log":
+      if (!Array.isArray(value)) return null;
+      return value.filter(r => r && typeof r === "object" && typeof r.day === "string" &&
+          (r.mood === "хорошо" || r.mood === "плохо"))
+        .map(r => ({ day: r.day, mood: r.mood }));
+    default:
+      return value;
+  }
+}
+
+function applyMemory(saved, target) {
+  if (typeof saved !== "object" || saved === null || Array.isArray(saved)) return false;
+  for (const k in target) {
+    if (!(k in saved)) continue;
+    const v = validateKey(k, saved[k]);
+    if (v !== null || target[k] === null) target[k] = v;
+  }
+  if (target.likes.length) target.likes = cleanLikesList(target.likes);
+  target.starts = target.starts.filter(s => !STOP_WORDS.has(s));
+  target.starts2 = target.starts2.filter(s =>
+    s.split(/\s+/).length && !STOP_WORDS.has(s.split(/\s+/)[0]));
+  return true;
+}
+
+// ---------- состояние бота ----------
+let mem = defaultMemory();
+let bot = {
+  awaitingWorry: false,
+  lastWasJoke: false,
+  turns: 0,
+  nextThought: 4 + Math.floor(Math.random() * 4),
+  SMALLTALK_INTENTS_SET: new Set(["привет","прощание","как дела","кто ты","спасибо",
+    "шутка","похвала","комплимент","настроение хорошее","настроение плохое"]),
+
+  init() {
+    this.wordCounts = {}; this.intentTotals = {};
+    this.vocab = {}; this.exactIntents = {};
+    for (const intent in TRAIN) {
+      this.wordCounts[intent] = {};
+      this.intentTotals[intent] = 0;
+      for (const phrase of TRAIN[intent]) {
+        const nphrase = normalize(phrase).join(" ");
+        this.exactIntents[nphrase] = intent;
+        for (const w of normalize(phrase)) {
+          this.wordCounts[intent][w] = (this.wordCounts[intent][w] || 0) + 1;
+          this.intentTotals[intent]++;
+          this.vocab[w] = (this.vocab[w] || 0) + 1;
+        }
+      }
+    }
+    this.totalWords = Object.values(this.intentTotals).reduce((a,b)=>a+b, 0) || 1;
+    this.vocabSize = Object.keys(this.vocab).length || 1;
+  },
+};
+
+// ---------- память ----------
+function save() { storeSet(MEMORY_KEY, JSON.stringify(mem)); }
+
+function loadMain() {
+  const raw = storeGet(MEMORY_KEY);
+  if (raw === null) return false;
+  try {
+    applyMemory(JSON.parse(raw), mem);
+    return true;
+  } catch (e) { return false; }
+}
+
+function restoreBackup() {
+  const raw = storeGet(BACKUP_KEY);
+  if (raw === null) return "no_backup";
+  try {
+    const fresh = defaultMemory();
+    const ok = applyMemory(JSON.parse(raw), fresh);
+    if (ok) { mem = fresh; save(); return "ok"; }
+    return "broken";
+  } catch (e) { return "broken"; }
+}
+
+// ---------- классификатор ----------
+function stemIntent(words) {
+  const votes = {};
+  for (const w of words) {
+    for (const intent in STEMS) {
+      for (const [root, sub] of STEMS[intent]) {
+        if ((sub && w.includes(root)) || (!sub && w === root))
+          votes[intent] = (votes[intent] || 0) + 1;
+      }
+    }
+  }
+  const keys = Object.keys(votes);
+  if (keys.length) {
+    const best = keys.reduce((a,b) => votes[b] > votes[a] ? b : a);
+    if (keys.filter(k => votes[k] === votes[best]).length === 1) return best;
+  }
+  return null;
+}
+
+function classify(words) {
+  const joined = words.join(" ");
+  if (bot.exactIntents[joined]) return bot.exactIntents[joined];
+  const stem = stemIntent(words);
+  if (stem) return stem;
+  if (words.length <= 1) return null;
+  let bestIntent = null, bestScore = -1e18;
+  for (const intent in bot.wordCounts) {
+    const counts = bot.wordCounts[intent];
+    let score = 0, known = 0;
+    for (const w of words) {
+      const pIntent = ((counts[w] || 0) + 1) / (bot.intentTotals[intent] + bot.vocabSize);
+      const pCommon = ((bot.vocab[w] || 0) + 1) / (bot.totalWords + bot.vocabSize);
+      score += Math.log(pIntent / pCommon);
+      if (counts[w]) known++;
+    }
+    const coverage = known / words.length;
+    if (coverage >= 0.6 && score > bestScore) { bestIntent = intent; bestScore = score; }
+  }
+  return bestIntent;
+}
+
+// ---------- цепь Маркова ----------
+function learnWords(words) {
+  if (words.length >= 3) {
+    if (!STOP_WORDS.has(words[0])) mem.starts.push(words[0]);
+    for (let i = 0; i < words.length - 1; i++) {
+      const key = words[i];
+      if (!mem.chain[key]) mem.chain[key] = [];
+      mem.chain[key].push(words[i + 1]);
+    }
+  }
+  if (words.length >= 4 && !STOP_WORDS.has(words[0])) {
+    mem.starts2.push(words[0] + " " + words[1]);
+    for (let i = 0; i < words.length - 2; i++) {
+      const key = words[i] + " " + words[i + 1];
+      if (!mem.chain2[key]) mem.chain2[key] = [];
+      mem.chain2[key].push(words[i + 2]);
+    }
+  }
+}
+
+function walkChain(result) {
+  for (let i = 0; i < 15; i++) {
+    let nexts = null;
+    if (result.length >= 2)
+      nexts = mem.chain2[result[result.length-2] + " " + result[result.length-1]];
+    if (!nexts || !nexts.length) nexts = mem.chain[result[result.length-1]];
+    if (!nexts || !nexts.length) break;
+    result.push(nexts[Math.floor(Math.random() * nexts.length)]);
+    if (result.length >= 15) break;
+  }
+  return result.length >= 3 ? result.join(" ") : null;
+}
+
+function generateOwnPhrase() {
+  if (!Object.keys(mem.chain).length && !Object.keys(mem.chain2).length) return null;
+  let result;
+  if (mem.starts2.length && Math.random() < 0.7)
+    result = mem.starts2[Math.floor(Math.random() * mem.starts2.length)].split(" ");
+  else if (mem.starts.length)
+    result = [mem.starts[Math.floor(Math.random() * mem.starts.length)]];
+  else return null;
+  return walkChain(result);
+}
+
+function generateFrom(words) {
+  let result = null;
+  for (let i = 0; i < words.length - 1; i++) {
+    if (mem.chain2[words[i] + " " + words[i+1]]) { result = words.slice(i, i+2); break; }
+  }
+  if (!result) {
+    for (const w of words) if (mem.chain[w]) { result = [w]; break; }
+  }
+  if (!result) return null;
+  return walkChain(result);
+}
+
+// ---------- выученные пары ----------
+function findTaughtAnswer(words) {
+  const joined = words.join(" ");
+  for (const question in mem.pairs) {
+    const answer = mem.pairs[question];
+    const qWords = question.split(" ");
+    if (!qWords.length || typeof answer !== "string") continue;
+    if (qWords.length <= 2) { if (joined === question) return answer; continue; }
+    const qset = new Set(words);
+    const matched = qWords.filter(w => qset.has(w)).length;
+    if (matched / qWords.length >= 0.6) return answer;
+  }
+  return null;
+}
+
+// ---------- эхо-фильтр ----------
+function isEcho(ownSet, againstSets, thresh = 0.8) {
+  for (const uw of againstSets) {
+    if (!uw || !uw.size) continue;
+    let inter = 0;
+    for (const w of ownSet) if (uw.has(w)) inter++;
+    if (inter / uw.size >= thresh) return true;
+  }
+  return false;
+}
+
+// ---------- любимое ----------
+function addLike(raw) {
+  let value = cleanValue(raw).replace(/^[—–-]+/, "").trim();
+  if (!value) return null;
+  const parts = value.split(DASH_SPLIT_RE);
+  if (parts.length >= 2) value = cleanValue(parts.pop()).replace(/^[—–-]+/, "").trim();
+  else value = stripCategory(value);
+  const existing = mem.likes.map(p => p.toLowerCase());
+  const added = [];
+  for (let part of value.split(/,| и /)) {
+    part = cleanValue(part);
+    if (part && !existing.includes(part.toLowerCase())) {
+      mem.likes.push(part); existing.push(part.toLowerCase()); added.push(part);
+    }
+  }
+  if (added.length) return added.join(", ") + " — записал в любимое!";
+  return "Это я уже знаю :)";
+}
+
+// ---------- день рождения ----------
+function daysUntilBirthday(day, month) {
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  let target = new Date(now.getFullYear(), month - 1, day);
+  if (target < today) target = new Date(now.getFullYear() + 1, month - 1, day);
+  return Math.floor((target - today) / 86400000);
+}
+
+function birthdayToday() {
+  const b = mem.birthday;
+  if (!b) return false;
+  const now = new Date();
+  return now.getDate() === b.day && now.getMonth() + 1 === b.month;
+}
+
+function checkBirthday() {
+  if (!birthdayToday()) return null;
+  const year = new Date().getFullYear();
+  if (mem.bday_greeted === year) return null;
+  mem.bday_greeted = year;
+  save();
+  const who = mem.name ? ", " + mem.name : "";
+  return "Кстати... Сегодня же твой день рождения! С днём рождения" + who + "!";
+}
+
+// ---------- напоминания ----------
+function checkReminders() {
+  const now = nowSec();
+  const due = [], kept = [];
+  for (const r of mem.reminders) {
+    if ((r.due || 0) <= now) due.push(r.text || "Пора!");
+    else kept.push(r);
+  }
+  if (due.length) {
+    mem.reminders = kept;
+    save();
+    for (const msg of due) addMsg("bot", "⏰ Напоминание: " + msg);
+  }
+}
+
+// ---------- настроение и мысли ----------
+function logMood(mood) {
+  mem.mood_log.push({ day: dayStr(), mood });
+  if (mem.mood_log.length > 500) mem.mood_log = mem.mood_log.slice(-500);
+}
+
+function topTopic() {
+  const texts = mem.recent.map(r => r.user).concat(mem.facts, mem.likes);
+  const counts = {};
+  for (const t of texts) {
+    for (const w of normalize(t)) {
+      if (w.length >= 4 && !STOP_WORDS.has(w)) counts[w] = (counts[w] || 0) + 1;
+    }
+  }
+  let best = null, bestCnt = 0;
+  for (const w in counts) if (counts[w] > bestCnt) { best = w; bestCnt = counts[w]; }
+  return bestCnt >= 2 ? best : null;
+}
+
+function makeThought() {
+  const topic = topTopic();
+  if (topic && Math.random() < 0.6) {
+    const variants = ["я заметил, что ты часто говоришь про " + topic + ".",
+                      "у меня в памяти всё больше про " + topic + "."];
+    return variants[Math.floor(Math.random() * variants.length)];
+  }
+  return THOUGHT_QUESTIONS[Math.floor(Math.random() * THOUGHT_QUESTIONS.length)];
+}
+
+function maybeThought(reply) {
+  bot.turns++;
+  if (bot.turns < bot.nextThought) return reply;
+  bot.turns = 0;
+  bot.nextThought = 4 + Math.floor(Math.random() * 4);
+  if (JOKES.includes(reply) || reply.startsWith("Пока") || reply.length < 20) return reply;
+  const thought = makeThought();
+  if (!thought) return reply;
+  return reply + "\nКстати, " + thought;
+}
+
+// ---------- приветствие на старте ----------
+function startupGreeting() {
+  const name = mem.name;
+  let warning = "";
+  if (!storage) warning = "Внимание: память браузера недоступна — я работаю, " +
+      "но память живёт только до закрытия вкладки.\n";
+  if (!name)
+    return warning + "Привет! Я Марков JS. Как тебя зовут? Скажи: меня зовут ... — и я запомню!";
+  if ((mem.bad_streak || 0) >= 2)
+    return warning + "Рад тебя видеть, " + name +
+           ". В прошлый раз ты был не в духе — как ты сейчас?";
+  const extras = [];
+  if (mem.met_at) {
+    const days = Math.floor((nowSec() - mem.met_at) / 86400);
+    if (days >= 1) extras.push("мы знакомы уже " + days +
+                               " " + pluralRu(days, "день", "дня", "дней"));
+  }
+  if (mem.birthday) {
+    const d = daysUntilBirthday(mem.birthday.day, mem.birthday.month);
+    if (d <= 7) extras.push("до дня рождения " + d +
+                            " " + pluralRu(d, "день", "дня", "дней"));
+  }
+  const total = mem.facts.length + mem.likes.length;
+  if (total) extras.push("я помню " + total + " " +
+                         pluralRu(total, "факт", "факта", "фактов") + " о тебе");
+  const bases = ["О, привет, " + name + "!", "Привет, " + name + "! Рад тебя видеть!",
+                 "С возвращением, " + name + "!"];
+  let out = warning + bases[Math.floor(Math.random() * bases.length)];
+  if (extras.length) return out + " " + extras[0] + ".";
+  return out + " Как твои дела?";
+}
+
+// ---------- диагностика ----------
+function diagnostics() {
+  return ["Моя диагностика:",
+    "слов в цепи: " + Object.keys(mem.chain).length +
+    ", стартов: " + mem.starts.length + ", биграмм: " + Object.keys(mem.chain2).length,
+    "выучено пар: " + Object.keys(mem.pairs).length +
+    ", фактов: " + mem.facts.length + ", любимого: " + mem.likes.length,
+    "тревог: " + mem.worries.length + ", напоминаний: " + mem.reminders.length +
+    ", записей настроения: " + mem.mood_log.length,
+    "размер памяти: " + JSON.stringify(mem).length + " символов",
+    "хранилище: " + (storage ? "постоянное" : "недоступно (оперативный режим)")].join("\n");
+}
+
+// ---------- день рождения: разбор ----------
+function parseBirthday(text) {
+  const m = BIRTHDAY_SET_RE.exec(text);
+  if (!m) return [null, null];
+  const day = parseInt(m[1], 10);
+  const word = m[2].toLowerCase();
+  let month = null;
+  for (const [pref, num] of MONTH_PREFIXES)
+    if (word.startsWith(pref)) { month = num; break; }
+  if (month === null) return [null, "month"];
+  if (!(day >= 1 && day <= DAYS_IN_MONTH[month - 1])) return [null, "day"];
+  return [{ day, month }, null];
+}
+
+// ---------- главный ответ ----------
+function answer(text) {
+  const words = normalize(text);
+  if (!words.length) return "Напиши что-нибудь, а я запомню!";
+  if (!COMMAND_RE.test(text)) learnWords(words);
+
+  // 1. обучение
+  let m = TEACH_RE.exec(text);
+  if (m) {
+    const question = normalize(m[1]).join(" ");
+    const reply = cleanValue(m[2]);
+    if (question && reply) {
+      mem.pairs[question] = reply;
+      learnWords(normalize(reply));
+      return "Усвоил!";
+    }
+    return "Не совсем понял, чему учить.";
+  }
+
+  // 2. доверие после "мне страшно"
+  if (bot.awaitingWorry) {
+    bot.awaitingWorry = false;
+    const exact = bot.exactIntents[words.join(" ")];
+    if (!COMMAND_RE.test(text) && !bot.SMALLTALK_INTENTS_SET.has(exact)) {
+      if (!mem.worries.includes(text)) mem.worries.push(text);
+      return WORRY_SAVED_REPLIES[Math.floor(Math.random() * WORRY_SAVED_REPLIES.length)];
+    }
+  }
+
+  // 3. имена
+  if (NAME_QUERY_RE.test(text)) {
+    if (mem.name) return NAME_KNOWN_REPLIES[Math.floor(Math.random() * NAME_KNOWN_REPLIES.length)]
+      .replace("{name}", mem.name);
+    return NAME_UNKNOWN_REPLIES[Math.floor(Math.random() * NAME_UNKNOWN_REPLIES.length)];
+  }
+  if (BOT_NAME_QUERY_RE.test(text))
+    return BOT_NAME_REPLIES[Math.floor(Math.random() * BOT_NAME_REPLIES.length)];
+
+  // 4. напоминания
+  m = REMIND_RE.exec(text);
+  if (m) {
+    const n = parseInt(m[1], 10), unit = m[2];
+    let rest = cleanValue(m[3].replace(/^(о|про|что)\s+/i, ""));
+    const seconds = unit.startsWith("сек") ? n : n * 60;
+    if (mem.reminders.length >= 20) return "У меня уже 20 напоминаний — давай без новых пока?";
+    mem.reminders.push({ due: nowSec() + seconds, text: rest });
+    const unitWord = unit.startsWith("сек")
+      ? pluralRu(n, "секунду", "секунды", "секунд")
+      : pluralRu(n, "минуту", "минуты", "минут");
+    return rest
+      ? "Хорошо! Через " + n + " " + unitWord + " напомню: " + rest + "."
+      : "Хорошо! Напомню через " + n + " " + unitWord + ".";
+  }
+
+  // 5. день рождения
+  const parsed = parseBirthday(text);
+  const bday = parsed[0], bdayErr = parsed[1];
+  if (bdayErr === "month") return "Не понял месяц! Напиши, например: я родился 15 марта";
+  if (bdayErr === "day") return "Такой даты не бывает! Проверь день и месяц.";
+  if (bday) {
+    mem.birthday = bday;
+    return "Запомнил: твой день рождения " + bday.day + " " + MONTH_NAMES[bday.month] + "!";
+  }
+  if (BIRTHDAY_QUERY_RE.test(text)) {
+    const b = mem.birthday;
+    if (!b) return "Ты мне ещё не говорил! Скажи, например: я родился 15 марта";
+    const d = daysUntilBirthday(b.day, b.month);
+    if (d === 0) {
+      const who = mem.name ? ", " + mem.name : "";
+      return "Сегодня! С днём рождения" + who + "!";
+    }
+    return "Твой день рождения " + b.day + " " + MONTH_NAMES[b.month] + ". До него " +
+      d + " " + pluralRu(d, "день", "дня", "дней") + ".";
+  }
+
+  // 6. сколько знакомы
+  if (MET_QUERY_RE.test(text)) {
+    if (mem.met_at === null)
+      return "Не знаю точно! Скажи 'меня зовут ...' — и я начну отсчёт.";
+    const days = Math.floor((nowSec() - mem.met_at) / 86400);
+    if (days <= 0) return "Мы знакомы меньше суток — но я уже успел многому научиться!";
+    return "Мы знакомы уже " + days + " " + pluralRu(days, "день", "дня", "дней") + "!";
+  }
+
+  // 7. статистика настроения
+  if (STAT_RE.test(text)) {
+    if (!mem.mood_log.length)
+      return "Пока не записывал настроений. Говори мне 'хорошо' или 'плохо' — и я заведу дневник!";
+    const cutoff = dayStrOf(new Date(Date.now() - 7 * 86400000));
+    const good = mem.mood_log.filter(r => r.mood === "хорошо" && r.day >= cutoff).length;
+    const bad = mem.mood_log.filter(r => r.mood === "плохо" && r.day >= cutoff).length;
+    return "За последние 7 дней: хорошо — " + good + ", плохо — " + bad + ".";
+  }
+
+  // 8. факты
+  for (const fp of FACT_PATTERNS) {
+    const kind = fp[0], pattern = fp[1];
+    m = pattern.exec(text);
+    if (!m) continue;
+    const value = cleanValue(m[1]);
+    if (!value) continue;
+    if (kind === "name") {
+      const nameVal = capitalizeName(value);
+      mem.name = nameVal;
+      if (mem.met_at === null) mem.met_at = nowSec();
+      return "Приятно познакомиться, " + nameVal + "! Буду помнить.";
+    }
+    if (kind === "age") {
+      const age = parseInt(value, 10);
+      if (age >= 1 && age <= 120) { mem.age = age; return "Запомнил: тебе " + age + "."; }
+      return "Так не бывает! Ты меня разыгрываешь?";
+    }
+    if (kind === "like") {
+      const reply = addLike(value);
+      if (reply) return reply;
+      continue;
+    }
+    if (kind === "fact") {
+      if (!mem.facts.includes(value)) { mem.facts.push(value); return "Запомнил!"; }
+      return "Это я уже знаю :)";
+    }
+  }
+
+  // 9. страх
+  if (FEAR_RE.test(text)) {
+    bot.awaitingWorry = true;
+    return FEAR_REPLIES[Math.floor(Math.random() * FEAR_REPLIES.length)];
+  }
+
+  // 10. автозапоминание
+  const lowered = text.toLowerCase();
+  if (!COMMAND_RE.test(text) && lowered.startsWith("я ") && words.length >= 3) {
+    if (!MOOD_ROOTS.some(root => lowered.includes(root))) {
+      if (!mem.facts.includes(text)) {
+        mem.facts.push(text);
+        return AUTO_FACT_REPLIES[Math.floor(Math.random() * AUTO_FACT_REPLIES.length)]
+          .replace("{fact}", text);
+      }
+      return "Это я уже знаю :)";
+    }
+  }
+
+  // 11. обо мне и забыть
+  const joined = words.join(" ");
+  if (joined.includes("знаешь обо мне")) {
+    const parts = [];
+    if (mem.name) parts.push("тебя зовут " + mem.name);
+    if (mem.age) parts.push("тебе " + mem.age);
+    if (mem.likes.length) parts.push("ты любишь " + mem.likes.join(", "));
+    for (const f of mem.facts) parts.push(f);
+    if (mem.worries.length)
+      parts.push("тебя тревожило: " + mem.worries.slice(-3).join(", "));
+    if (parts.length) return "Я помню: " + parts.join("; ") + ".";
+    return "Пока ничего! Расскажи о себе.";
+  }
+  if (["забудь все","забудь все обо мне","сотри память","забудь все что знаешь"].includes(joined)) {
+    mem = defaultMemory();
+    save();
+    return "Память очищена. Кто ты вообще такой? :)";
+  }
+
+  // 11.5. память и диагностика
+  if (joined === "сохрани память" || joined === "сделай копию памяти") {
+    storeSet(BACKUP_KEY, JSON.stringify(mem));
+    if (!storage) return "Хранилище недоступно — копию сохранить не получится.";
+    return "Память сохранена в резервную копию — теперь не потеряется!";
+  }
+  if (joined === "восстанови память" || joined === "верни память") {
+    const res = restoreBackup();
+    if (res === "ok") return "Память восстановлена из резервной копии!";
+    if (res === "no_backup")
+      return "Резервной копии пока нет. Скажи 'сохрани память' — я её создам.";
+    return "Резервная копия повреждена — восстановить из неё не получилось.";
+  }
+  if (joined === "диагностика") return diagnostics();
+
+  // 12. выученные пары
+  const taught = findTaughtAnswer(words);
+  if (taught) return taught;
+
+  // 13. продолжения
+  if (FOLLOWUP_SET.has(joined)) {
+    if (bot.lastWasJoke) return JOKES[Math.floor(Math.random() * JOKES.length)];
+    if (mem.recent.length) {
+      const seedWords = normalize(mem.recent[mem.recent.length - 1].user);
+      const own = generateFrom(seedWords);
+      if (own) return own + " (продолжаю мысль)";
+      return "У меня пока мало мыслей про это. Расскажи ещё!";
+    }
+    return "О чём продолжаем? Я не помню, о чём мы говорили.";
+  }
+
+  // 14. классификатор
+  const intent = classify(words);
+  if (intent) {
+    const name = mem.name;
+    const pick = arr => arr[Math.floor(Math.random() * arr.length)];
+    if (intent === "привет" && name) return "Привет, " + name + "! Рад тебя видеть.";
+    if (intent === "шутка") return pick(JOKES);
+    if (intent === "кто ты" && name)
+      return "Я маленький бот, меня написал мой создатель. А ты, если не ошибаюсь, " + name + "!";
+    if (intent === "прощание") { save(); return "Пока! Возвращайся скорее!"; }
+    if (intent === "настроение хорошее") {
+      mem.bad_streak = 0; logMood("хорошо"); return pick(GOOD_MOOD_REPLIES);
+    }
+    if (intent === "настроение плохое") {
+      mem.bad_streak = (mem.bad_streak || 0) + 1; logMood("плохо");
+      return mem.bad_streak >= 2 ? pick(SOFT_BAD_REPLIES) : pick(BAD_MOOD_REPLIES);
+    }
+    if (intent === "похвала") return pick(PRAISE_REPLIES);
+    if (intent === "комплимент") return pick(COMPLIMENT_REPLIES);
+    if (intent === "страх") { bot.awaitingWorry = true; return pick(FEAR_REPLIES); }
+    if (intent === "как дела" && name)
+      return "Всё отлично, " + name + "! Учусь новым фразам. А у тебя как?";
+    return { "привет": pick(HELLO_REPLIES),
+             "как дела": pick(HOW_ARE_YOU_REPLIES),
+             "кто ты": pick(WHO_I_AM_REPLIES),
+             "спасибо": pick(["Всегда пожалуйста!", "Обращайся!", "Не за что!"]) }[intent];
+  }
+
+  // 15. фантазия без эха
+  const recentSets = mem.recent.slice(-5).map(r => new Set(normalize(r.user)));
+  let own = generateOwnPhrase();
+  for (let tries = 0; tries < 4 && own !== null; tries++) {
+    const ownSet = new Set(normalize(own));
+    if (!isEcho(ownSet, recentSets.concat([new Set(words)])))
+      return own + " (я придумал сам, если что)";
+    own = generateOwnPhrase();
+  }
+
+  // 16. честное признание
+  return UNKNOWN_REPLIES[Math.floor(Math.random() * UNKNOWN_REPLIES.length)];
+}
+
+// ---------- интерфейс ----------
+const chatEl = document.getElementById("chat");
+const inpEl = document.getElementById("inp");
+
+function addMsg(who, text) {
+  const div = document.createElement("div");
+  div.className = "msg " + who;
+  div.textContent = text;
+  chatEl.appendChild(div);
+  chatEl.scrollTop = chatEl.scrollHeight;
+}
+
+function handleUser(text) {
+  addMsg("user", text);
+  let reply = answer(text);
+  bot.lastWasJoke = JOKES.includes(reply);
+  mem.recent.push({ user: text.trim(), bot: reply });
+  if (mem.recent.length > 5) mem.recent = mem.recent.slice(-5);
+  reply = maybeThought(reply);
+  save();
+  addMsg("bot", reply);
+}
+
+function sendCurrent() {
+  const text = inpEl.value.trim();
+  if (!text) return;
+  inpEl.value = "";
+  handleUser(text);
+}
+
+document.getElementById("send").addEventListener("click", sendCurrent);
+inpEl.addEventListener("keydown", e => { if (e.key === "Enter") sendCurrent(); });
+
+// экспорт памяти файлом (формат memory2.json — совместим с Python-версией)
+document.getElementById("exportBtn").addEventListener("click", () => {
+  const blob = new Blob([JSON.stringify(mem, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "markov_memory.json";
+  a.click();
+});
+
+// импорт: и память JS-бота, и родная memory2.json от Python-версии
+document.getElementById("importBtn").addEventListener("click", () =>
+  document.getElementById("fileInp").click());
+document.getElementById("fileInp").addEventListener("change", e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const fresh = defaultMemory();
+      applyMemory(JSON.parse(reader.result), fresh);
+      mem = fresh;
+      save();
+      addMsg("bot", "Память импортирована! Проверю себя: " + startupGreeting());
+    } catch (err) {
+      addMsg("bot", "Файл не похож на память Маркова — импорт не получился.");
+    }
+  };
+  reader.readAsText(file, "utf-8");
+  e.target.value = "";
+});
+
+// ---------- запуск ----------
+bot.init();
+loadMain();
+addMsg("bot", startupGreeting());
+const bdayGreet = checkBirthday();
+if (bdayGreet) addMsg("bot", bdayGreet);
+setInterval(checkReminders, 1000);
+</script>
+</body>
+</html>
